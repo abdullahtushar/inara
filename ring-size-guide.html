@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ring Size Guide — INARA Bangladesh</title>
+  <link rel="icon" type="image/png" href="/assets/favicon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;600;700&family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/css/store.css" />
+</head>
+<body>
+  <div id="siteHeaderRoot"></div>
+
+  <main>
+    <section class="section" style="padding-bottom:32px;">
+      <div class="container">
+        <a href="/" class="page-home-bar">&larr; Back to Home</a>
+
+        <div class="feature-card dark-feature" style="margin-bottom:24px;">
+          <div>
+            <p class="section-kicker">Easy Ring Size Finder</p>
+            <h1 class="section-title" style="color:#ffffff;">Find Your Perfect Ring Size</h1>
+            <p class="section-subtitle">
+              No measuring tape? No problem. Pick whichever method below is easiest for you &mdash; it takes less than 1 minute to find your exact US ring size.
+            </p>
+            <div style="display:flex;flex-wrap:wrap;gap:12px;margin-top:22px;">
+              <a href="/ring-sizer/index.html" class="btn btn-primary">START SCREEN RING SIZER</a>
+              <a href="#size-calculator" class="btn btn-outline" style="background:transparent;color:#fff;border-color:rgba(255,255,255,0.3);">Use Quick Calculator</a>
+              <a href="/shop.html" class="btn btn-outline" style="background:transparent;color:#fff;border-color:rgba(255,255,255,0.3);">Browse Rings</a>
+            </div>
+          </div>
+          <div style="padding:22px;border-radius:16px;background:rgba(255,255,255,0.05);border:1px solid rgba(255,255,255,0.14);display:grid;gap:10px;font-size:13.5px;">
+            <strong style="font-size:15px;">Quick Tips for the Best Fit</strong>
+            <div>&bull; Measure your finger at normal room temperature (fingers shrink slightly when cold).</div>
+            <div>&bull; Make sure the ring can slide comfortably over your knuckle.</div>
+            <div>&bull; If you are between two sizes, we automatically suggest the slightly larger comfort size.</div>
+          </div>
+        </div>
+
+        <div class="guide-methods-grid" id="screen-sizer">
+          <div class="guide-method-card featured">
+            <span class="guide-step-num">Option 1 &middot; Easiest</span>
+            <h2 class="font-serif" style="margin:0;font-size:21px;">Measure Directly on Your Screen</h2>
+            <p style="margin:0;font-size:13.5px;color:#555;line-height:1.55;flex:1;">
+              Place any ATM, debit, or NID card on your screen to match the box size. Then lay a ring you already wear (or use the on-screen ruler) to see your US size right away.
+            </p>
+            <a href="/ring-sizer/index.html" class="btn btn-primary btn-sm" style="align-self:flex-start;">Start Screen Ring Sizer &rarr;</a>
+          </div>
+
+          <div class="guide-method-card">
+            <span class="guide-step-num">Option 2 &middot; Paper &amp; Ruler</span>
+            <h2 class="font-serif" style="margin:0;font-size:21px;">Measure with a Strip of Paper</h2>
+            <p style="margin:0;font-size:13.5px;color:#555;line-height:1.55;flex:1;">
+              1. Wrap a thin paper strip snugly around your finger.<br />
+              2. Mark where the ends meet.<br />
+              3. Measure the length on a ruler and enter it below.
+            </p>
+            <button type="button" class="btn btn-outline btn-sm" id="jumpToPaperCalc" style="align-self:flex-start;">Use Size Calculator Below &darr;</button>
+          </div>
+
+          <div class="guide-method-card">
+            <span class="guide-step-num">Option 3 &middot; Existing Ring</span>
+            <h2 class="font-serif" style="margin:0;font-size:21px;">Measure a Ring You Wear</h2>
+            <p style="margin:0;font-size:13.5px;color:#555;line-height:1.55;flex:1;">
+              1. Pick a ring that fits the finger you want.<br />
+              2. Place it flat on a ruler.<br />
+              3. Measure the inside width (not the outer metal) and enter it below.
+            </p>
+            <button type="button" class="btn btn-outline btn-sm" id="jumpToRingCalc" style="align-self:flex-start;">Enter Ring Width Below &darr;</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-soft" id="size-calculator" style="padding-top:36px;">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <p class="section-kicker">Step 2 &middot; Instant Result</p>
+            <h2 class="section-title">Quick Ring Size Calculator</h2>
+            <p class="section-subtitle">Type the measurement from your ruler or paper strip (supports English or বাংলা digits).</p>
+          </div>
+        </div>
+
+        <div class="engine-workbench">
+          <div class="engine-grid">
+            <div style="display:grid;gap:14px;">
+              <div>
+                <label class="field-label">What did you measure?</label>
+                <div class="chip-row" id="rgTypeChips">
+                  <button type="button" class="chip-btn active" data-type="circumference">Paper Strip Length (Around Finger)</button>
+                  <button type="button" class="chip-btn" data-type="diameter">Inside Width of Your Ring</button>
+                </div>
+              </div>
+
+              <div>
+                <label class="field-label">Ruler Unit</label>
+                <div class="chip-row" id="rgUnitChips">
+                  <button type="button" class="chip-btn active" data-unit="mm">Millimetres (mm)</button>
+                  <button type="button" class="chip-btn" data-unit="cm">Centimetres (cm)</button>
+                  <button type="button" class="chip-btn" data-unit="inch">Inches (in)</button>
+                </div>
+              </div>
+
+              <div>
+                <label class="field-label" for="rgInput">Enter your measurement (e.g. 54.4 or ৫৪.৪)</label>
+                <input id="rgInput" class="text-input font-bn" value="54.4" placeholder="e.g. 54.4 or ৫৪.৪" style="font-size:18px;font-weight:600;" />
+              </div>
+
+              <div>
+                <label class="field-label">Common Examples (Tap to try)</label>
+                <div class="chip-row" id="rgPresets">
+                  <button type="button" class="chip-btn" data-preset="circumference|mm|54.4">54.4 mm (Paper Strip) &rarr; US 7</button>
+                  <button type="button" class="chip-btn" data-preset="diameter|mm|17.35">17.35 mm (Ring Width) &rarr; US 7</button>
+                  <button type="button" class="chip-btn" data-preset="circumference|cm|5.44">5.44 cm (Paper Strip) &rarr; US 7</button>
+                  <button type="button" class="chip-btn font-bn" data-preset="circumference|mm|৫৪.৪">৫৪.৪ mm (বাংলা) &rarr; US 7</button>
+                  <button type="button" class="chip-btn" data-preset="circumference|mm|62.33">62.33 mm (Paper Strip) &rarr; US 10</button>
+                </div>
+              </div>
+            </div>
+
+            <div class="engine-result-box" id="rgResultBox"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <p class="section-kicker">Reference Chart</p>
+            <h2 class="section-title">US 3 &ndash; US 13 Ring Size Chart</h2>
+            <p class="section-subtitle">Your matched size highlights automatically in the chart below.</p>
+          </div>
+          <a href="/ring-sizer/index.html" class="btn btn-primary btn-sm">Measure on Screen Instead</a>
+        </div>
+
+        <div style="overflow-x:auto;border:1px solid #eee;border-radius:14px;">
+          <table class="size-table" id="rgSizeTable">
+            <thead>
+              <tr>
+                <th>US Size</th>
+                <th>Inside Width (mm)</th>
+                <th>Around Finger (mm)</th>
+                <th>Around Finger (cm)</th>
+                <th>Around Finger (inch)</th>
+              </tr>
+            </thead>
+            <tbody></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="siteFooterRoot"></div>
+  <script type="module" src="/js/ring-guide.js"></script>
+</body>
+</html>

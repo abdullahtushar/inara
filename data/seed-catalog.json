@@ -1,0 +1,867 @@
+{
+  "categories": [
+    {
+      "id": "cmx6o25ef0003nhd4ibq2akn2",
+      "name": "Couple Rings",
+      "slug": "couple-rings",
+      "description": "Matched bands crafted for promises, milestones and shared stories.",
+      "imageUrl": "/images/catalog/couple-rings.svg",
+      "sortOrder": 1,
+      "isActive": 1
+    },
+    {
+      "id": "cmx6o25ek0004nhd4mern8biw",
+      "name": "Name Engraved Rings",
+      "slug": "name-engraved-rings",
+      "description": "Precision laser-engraved rings carrying names close to your heart.",
+      "imageUrl": "/images/catalog/name-engraved-rings.svg",
+      "sortOrder": 2,
+      "isActive": 1
+    },
+    {
+      "id": "cmx6o25er0005nhd4lzgm7tk8",
+      "name": "Personalized Rings",
+      "slug": "personalized-rings",
+      "description": "Custom initials, meaningful dates and bespoke silhouettes.",
+      "imageUrl": "/images/catalog/personalized-rings.svg",
+      "sortOrder": 3,
+      "isActive": 1
+    },
+    {
+      "id": "cmx6o25ex0006nhd4wf6qkxvm",
+      "name": "Minimalist Rings",
+      "slug": "minimalist-rings",
+      "description": "Lightweight everyday silhouettes with a refined luxury finish.",
+      "imageUrl": "/images/catalog/minimalist-rings.svg",
+      "sortOrder": 4,
+      "isActive": 1
+    },
+    {
+      "id": "cmx6o25f10007nhd4y4x1h6t8",
+      "name": "Fingerprint Rings",
+      "slug": "fingerprint-rings",
+      "description": "One-of-a-kind rings etched directly from your loved one’s fingerprint.",
+      "imageUrl": "/images/catalog/fingerprint-rings.svg",
+      "sortOrder": 5,
+      "isActive": 1
+    },
+    {
+      "id": "cmx6o25f70008nhd4w4ijeesw",
+      "name": "Promise Rings",
+      "slug": "promise-rings",
+      "description": "Timeless tokens of commitment designed for unforgettable gifting.",
+      "imageUrl": "/images/catalog/promise-rings.svg",
+      "sortOrder": 6,
+      "isActive": 1
+    },
+    {
+      "id": "cmx6o25fc0009nhd4j9w6tg62",
+      "name": "Adjustable Rings",
+      "slug": "adjustable-rings",
+      "description": "Open-band convenience when you are gifting without an exact size.",
+      "imageUrl": "/images/catalog/adjustable-rings.svg",
+      "sortOrder": 7,
+      "isActive": 1
+    },
+    {
+      "id": "cmx6o25ff000anhd47cmniht0",
+      "name": "Gift Rings",
+      "slug": "gift-rings",
+      "description": "Presented in INARA keepsake packaging ready for gifting.",
+      "imageUrl": "/images/catalog/gift-rings.svg",
+      "sortOrder": 8,
+      "isActive": 1
+    }
+  ],
+  "products": [
+    {
+      "id": "cmx6o25fq000cnhd4j6vnxw3e",
+      "title": "Noor Custom Name Band",
+      "slug": "noor-custom-name-band",
+      "subtitle": "Signature custom name engraving on satin-polished stainless steel",
+      "description": "Crafted for daily wear with clean minimalist curves and crisp personalized name or word engraving along the band.",
+      "material": "316L Surgical Stainless Steel · 18K Gold Vermeil Option",
+      "deliveryInfo": "Delivered within 2-5 business days across Bangladesh",
+      "priceBdt": 1450,
+      "previousPriceBdt": 1750,
+      "discountPercent": 17,
+      "isCustomizable": 1,
+      "allowEngravedName": 1,
+      "allowSpecialDate": 1,
+      "allowShortMessage": 1,
+      "allowFingerprint": 0,
+      "allowReferenceImage": 0,
+      "allowAdditionalNotes": 1,
+      "isBestSeller": 1,
+      "isNewArrival": 1,
+      "isActive": 1,
+      "categoryId": "cmx6o25ek0004nhd4mern8biw"
+    },
+    {
+      "id": "cmx6o25g0000qnhd45wcx4kfq",
+      "title": "Ayaat Fingerprint Keepsake Ring",
+      "slug": "ayaat-fingerprint-keepsake-ring",
+      "subtitle": "True-impression fingerprint etching on a comfort-fit band",
+      "description": "Upload a clear photo of your fingerprint and let our studio etch the exact ridge impression onto a lasting heirloom ring.",
+      "material": "925 Sterling Silver / Titanium Core",
+      "deliveryInfo": "Delivered within 2-5 business days across Bangladesh",
+      "priceBdt": 2450,
+      "previousPriceBdt": 2850,
+      "discountPercent": 14,
+      "isCustomizable": 1,
+      "allowEngravedName": 1,
+      "allowSpecialDate": 1,
+      "allowShortMessage": 0,
+      "allowFingerprint": 1,
+      "allowReferenceImage": 1,
+      "allowAdditionalNotes": 1,
+      "isBestSeller": 1,
+      "isNewArrival": 1,
+      "isActive": 1,
+      "categoryId": "cmx6o25f10007nhd4y4x1h6t8"
+    },
+    {
+      "id": "cmx6o25gb0013nhd4zg9gj8uj",
+      "title": "Safiya Eternal Couple Set",
+      "slug": "safiya-eternal-couple-set",
+      "subtitle": "Matched pair with hidden inside-band date or name engraving",
+      "description": "Designed as a balanced pair—sleek brushed lines on one band and delicate shimmer on the other, engraved with your special date inside.",
+      "material": "Anti-tarnish 316L Steel & Cubic Zirconia",
+      "deliveryInfo": "Delivered within 2-5 business days across Bangladesh",
+      "priceBdt": 2200,
+      "previousPriceBdt": 2600,
+      "discountPercent": 15,
+      "isCustomizable": 1,
+      "allowEngravedName": 1,
+      "allowSpecialDate": 1,
+      "allowShortMessage": 1,
+      "allowFingerprint": 0,
+      "allowReferenceImage": 0,
+      "allowAdditionalNotes": 1,
+      "isBestSeller": 1,
+      "isNewArrival": 0,
+      "isActive": 1,
+      "categoryId": "cmx6o25ef0003nhd4ibq2akn2"
+    },
+    {
+      "id": "cmx6o25gn001gnhd4a0pkksd8",
+      "title": "Meher Signature Monogram Ring",
+      "slug": "meher-signature-monogram-ring",
+      "subtitle": "Personalized signet face with custom initials or symbol",
+      "description": "A modern oval signet crafted for subtle luxury. Add custom initials, special dates, or upload a sketch reference.",
+      "material": "18K Gold Plated Brass · Tarnish-Resistant Coat",
+      "deliveryInfo": "Delivered within 2-5 business days across Bangladesh",
+      "priceBdt": 1650,
+      "previousPriceBdt": null,
+      "discountPercent": null,
+      "isCustomizable": 1,
+      "allowEngravedName": 1,
+      "allowSpecialDate": 1,
+      "allowShortMessage": 1,
+      "allowFingerprint": 0,
+      "allowReferenceImage": 1,
+      "allowAdditionalNotes": 1,
+      "isBestSeller": 0,
+      "isNewArrival": 1,
+      "isActive": 1,
+      "categoryId": "cmx6o25er0005nhd4lzgm7tk8"
+    },
+    {
+      "id": "cmx6o25gx001snhd4m7v9wshd",
+      "title": "Zoya Slim Halo Ring",
+      "slug": "zoya-slim-halo-ring",
+      "subtitle": "Ultra-fine minimalist band with single solitaire accent",
+      "description": "Clean everyday proportions made to stack effortlessly or shine solo.",
+      "material": "Rhodium & 18K Gold Finish",
+      "deliveryInfo": "Delivered within 2-5 business days across Bangladesh",
+      "priceBdt": 980,
+      "previousPriceBdt": 1200,
+      "discountPercent": 18,
+      "isCustomizable": 0,
+      "allowEngravedName": 0,
+      "allowSpecialDate": 0,
+      "allowShortMessage": 0,
+      "allowFingerprint": 0,
+      "allowReferenceImage": 0,
+      "allowAdditionalNotes": 0,
+      "isBestSeller": 1,
+      "isNewArrival": 0,
+      "isActive": 1,
+      "categoryId": "cmx6o25ex0006nhd4wf6qkxvm"
+    },
+    {
+      "id": "cmx6o25h90025nhd4aduxm3ce",
+      "title": "Alizeh Solitaire Promise Ring",
+      "slug": "alizeh-solitaire-promise-ring",
+      "subtitle": "Classic four-prong crystal promise ring with gift box",
+      "description": "A delicate luminous centerpiece paired with optional inner-band engraving for milestone moments.",
+      "material": "925 Sterling Silver Plated · AAA Grade Stone",
+      "deliveryInfo": "Delivered within 2-5 business days across Bangladesh",
+      "priceBdt": 1850,
+      "previousPriceBdt": 2100,
+      "discountPercent": 12,
+      "isCustomizable": 1,
+      "allowEngravedName": 1,
+      "allowSpecialDate": 1,
+      "allowShortMessage": 0,
+      "allowFingerprint": 0,
+      "allowReferenceImage": 0,
+      "allowAdditionalNotes": 1,
+      "isBestSeller": 0,
+      "isNewArrival": 1,
+      "isActive": 1,
+      "categoryId": "cmx6o25f70008nhd4w4ijeesw"
+    },
+    {
+      "id": "cmx6o25hk002hnhd4xikmoxn5",
+      "title": "Gulbahar Daisy Open Ring",
+      "slug": "gulbahar-daisy-open-ring",
+      "subtitle": "Floral gold open-band ring for effortless gifting",
+      "description": "Inspired by our signature floral aesthetic with a smooth adjustable band that gently conforms to your finger.",
+      "material": "18K Gold Vermeil · Enamel Petals",
+      "deliveryInfo": "Delivered within 2-5 business days across Bangladesh",
+      "priceBdt": 1290,
+      "previousPriceBdt": null,
+      "discountPercent": null,
+      "isCustomizable": 0,
+      "allowEngravedName": 0,
+      "allowSpecialDate": 0,
+      "allowShortMessage": 0,
+      "allowFingerprint": 0,
+      "allowReferenceImage": 0,
+      "allowAdditionalNotes": 0,
+      "isBestSeller": 1,
+      "isNewArrival": 1,
+      "isActive": 1,
+      "categoryId": "cmx6o25fc0009nhd4j9w6tg62"
+    },
+    {
+      "id": "cmx6o25hr002nnhd43k6flmih",
+      "title": "Inara Signature Gift Ring Box Edition",
+      "slug": "inara-signature-gift-ring",
+      "subtitle": "Curated gift-ready ring presented in an engraved keepsake box",
+      "description": "Includes custom inner engraving and an INARA velvet ribbon box ready to hand straight to someone special.",
+      "material": "18K Rose Gold Finish",
+      "deliveryInfo": "Delivered within 2-5 business days across Bangladesh",
+      "priceBdt": 1590,
+      "previousPriceBdt": 1890,
+      "discountPercent": 16,
+      "isCustomizable": 1,
+      "allowEngravedName": 1,
+      "allowSpecialDate": 1,
+      "allowShortMessage": 1,
+      "allowFingerprint": 0,
+      "allowReferenceImage": 0,
+      "allowAdditionalNotes": 1,
+      "isBestSeller": 0,
+      "isNewArrival": 1,
+      "isActive": 1,
+      "categoryId": "cmx6o25ff000anhd47cmniht0"
+    }
+  ],
+  "images": [
+    {
+      "id": "cmx6o25fq000dnhd4a1pi2v0k",
+      "productId": "cmx6o25fq000cnhd4j6vnxw3e",
+      "url": "/images/catalog/name-engraved-rings.svg",
+      "altText": "Noor Custom Name Band — INARA",
+      "sortOrder": 1
+    },
+    {
+      "id": "cmx6o25g0000rnhd4btwblsps",
+      "productId": "cmx6o25g0000qnhd45wcx4kfq",
+      "url": "/images/catalog/fingerprint-rings.svg",
+      "altText": "Ayaat Fingerprint Keepsake Ring — INARA",
+      "sortOrder": 1
+    },
+    {
+      "id": "cmx6o25gb0014nhd43c9jbywc",
+      "productId": "cmx6o25gb0013nhd4zg9gj8uj",
+      "url": "/images/catalog/couple-rings.svg",
+      "altText": "Safiya Eternal Couple Set — INARA",
+      "sortOrder": 1
+    },
+    {
+      "id": "cmx6o25gn001hnhd4d2i5zsui",
+      "productId": "cmx6o25gn001gnhd4a0pkksd8",
+      "url": "/images/catalog/personalized-rings.svg",
+      "altText": "Meher Signature Monogram Ring — INARA",
+      "sortOrder": 1
+    },
+    {
+      "id": "cmx6o25gy001tnhd4u96m8hzn",
+      "productId": "cmx6o25gx001snhd4m7v9wshd",
+      "url": "/images/catalog/minimalist-rings.svg",
+      "altText": "Zoya Slim Halo Ring — INARA",
+      "sortOrder": 1
+    },
+    {
+      "id": "cmx6o25h90026nhd4u7bnzg3n",
+      "productId": "cmx6o25h90025nhd4aduxm3ce",
+      "url": "/images/catalog/promise-rings.svg",
+      "altText": "Alizeh Solitaire Promise Ring — INARA",
+      "sortOrder": 1
+    },
+    {
+      "id": "cmx6o25hk002inhd4rp8sht7d",
+      "productId": "cmx6o25hk002hnhd4xikmoxn5",
+      "url": "/assets/inara-cover-banner.jpg",
+      "altText": "Gulbahar Daisy Open Ring — INARA",
+      "sortOrder": 1
+    },
+    {
+      "id": "cmx6o25hr002onhd4vsgoobzx",
+      "productId": "cmx6o25hr002nnhd43k6flmih",
+      "url": "/images/catalog/gift-rings.svg",
+      "altText": "Inara Signature Gift Ring Box Edition — INARA",
+      "sortOrder": 1
+    }
+  ],
+  "sizes": [
+    {
+      "id": "cmx6o25fq000enhd4swahg913",
+      "productId": "cmx6o25fq000cnhd4j6vnxw3e",
+      "usSize": "5",
+      "diameterMm": 15.7,
+      "stockQty": 8,
+      "sortOrder": 1
+    },
+    {
+      "id": "cmx6o25g1000snhd4s2gvyvv8",
+      "productId": "cmx6o25g0000qnhd45wcx4kfq",
+      "usSize": "5",
+      "diameterMm": 15.7,
+      "stockQty": 8,
+      "sortOrder": 1
+    },
+    {
+      "id": "cmx6o25gb0015nhd48498obkg",
+      "productId": "cmx6o25gb0013nhd4zg9gj8uj",
+      "usSize": "5",
+      "diameterMm": 15.7,
+      "stockQty": 8,
+      "sortOrder": 1
+    },
+    {
+      "id": "cmx6o25gn001inhd48adt9qqt",
+      "productId": "cmx6o25gn001gnhd4a0pkksd8",
+      "usSize": "5",
+      "diameterMm": 15.7,
+      "stockQty": 8,
+      "sortOrder": 1
+    },
+    {
+      "id": "cmx6o25gy001unhd4wlo2sz0k",
+      "productId": "cmx6o25gx001snhd4m7v9wshd",
+      "usSize": "5",
+      "diameterMm": 15.7,
+      "stockQty": 8,
+      "sortOrder": 1
+    },
+    {
+      "id": "cmx6o25h90027nhd4iuvw9lcd",
+      "productId": "cmx6o25h90025nhd4aduxm3ce",
+      "usSize": "5",
+      "diameterMm": 15.7,
+      "stockQty": 8,
+      "sortOrder": 1
+    },
+    {
+      "id": "cmx6o25hk002jnhd4hu8ueo33",
+      "productId": "cmx6o25hk002hnhd4xikmoxn5",
+      "usSize": "Adjustable (Fits US 5-9)",
+      "diameterMm": null,
+      "stockQty": 22,
+      "sortOrder": 1
+    },
+    {
+      "id": "cmx6o25hr002pnhd4lahua08b",
+      "productId": "cmx6o25hr002nnhd43k6flmih",
+      "usSize": "5",
+      "diameterMm": 15.7,
+      "stockQty": 8,
+      "sortOrder": 1
+    },
+    {
+      "id": "cmx6o25fq000fnhd4mbydg7oc",
+      "productId": "cmx6o25fq000cnhd4j6vnxw3e",
+      "usSize": "6",
+      "diameterMm": 16.5,
+      "stockQty": 12,
+      "sortOrder": 2
+    },
+    {
+      "id": "cmx6o25g1000tnhd4kpw0z5yf",
+      "productId": "cmx6o25g0000qnhd45wcx4kfq",
+      "usSize": "6",
+      "diameterMm": 16.5,
+      "stockQty": 12,
+      "sortOrder": 2
+    },
+    {
+      "id": "cmx6o25gb0016nhd4kiv14353",
+      "productId": "cmx6o25gb0013nhd4zg9gj8uj",
+      "usSize": "6",
+      "diameterMm": 16.5,
+      "stockQty": 12,
+      "sortOrder": 2
+    },
+    {
+      "id": "cmx6o25gn001jnhd49eszx5aq",
+      "productId": "cmx6o25gn001gnhd4a0pkksd8",
+      "usSize": "6",
+      "diameterMm": 16.5,
+      "stockQty": 12,
+      "sortOrder": 2
+    },
+    {
+      "id": "cmx6o25gy001vnhd4ogi3l4v2",
+      "productId": "cmx6o25gx001snhd4m7v9wshd",
+      "usSize": "6",
+      "diameterMm": 16.5,
+      "stockQty": 12,
+      "sortOrder": 2
+    },
+    {
+      "id": "cmx6o25h90028nhd4fobc9lq3",
+      "productId": "cmx6o25h90025nhd4aduxm3ce",
+      "usSize": "6",
+      "diameterMm": 16.5,
+      "stockQty": 12,
+      "sortOrder": 2
+    },
+    {
+      "id": "cmx6o25hr002qnhd45zh96rpo",
+      "productId": "cmx6o25hr002nnhd43k6flmih",
+      "usSize": "6",
+      "diameterMm": 16.5,
+      "stockQty": 12,
+      "sortOrder": 2
+    },
+    {
+      "id": "cmx6o25fq000gnhd4thn8zg94",
+      "productId": "cmx6o25fq000cnhd4j6vnxw3e",
+      "usSize": "7",
+      "diameterMm": 17.3,
+      "stockQty": 15,
+      "sortOrder": 3
+    },
+    {
+      "id": "cmx6o25g1000unhd4225yleam",
+      "productId": "cmx6o25g0000qnhd45wcx4kfq",
+      "usSize": "7",
+      "diameterMm": 17.3,
+      "stockQty": 15,
+      "sortOrder": 3
+    },
+    {
+      "id": "cmx6o25gb0017nhd428ttrr38",
+      "productId": "cmx6o25gb0013nhd4zg9gj8uj",
+      "usSize": "7",
+      "diameterMm": 17.3,
+      "stockQty": 15,
+      "sortOrder": 3
+    },
+    {
+      "id": "cmx6o25gn001knhd469s5qrx8",
+      "productId": "cmx6o25gn001gnhd4a0pkksd8",
+      "usSize": "7",
+      "diameterMm": 17.3,
+      "stockQty": 15,
+      "sortOrder": 3
+    },
+    {
+      "id": "cmx6o25gy001wnhd4rlbxts4h",
+      "productId": "cmx6o25gx001snhd4m7v9wshd",
+      "usSize": "7",
+      "diameterMm": 17.3,
+      "stockQty": 15,
+      "sortOrder": 3
+    },
+    {
+      "id": "cmx6o25h90029nhd4vgok0bza",
+      "productId": "cmx6o25h90025nhd4aduxm3ce",
+      "usSize": "7",
+      "diameterMm": 17.3,
+      "stockQty": 15,
+      "sortOrder": 3
+    },
+    {
+      "id": "cmx6o25hr002rnhd4bn57azan",
+      "productId": "cmx6o25hr002nnhd43k6flmih",
+      "usSize": "7",
+      "diameterMm": 17.3,
+      "stockQty": 15,
+      "sortOrder": 3
+    },
+    {
+      "id": "cmx6o25fq000hnhd4syah6tps",
+      "productId": "cmx6o25fq000cnhd4j6vnxw3e",
+      "usSize": "7.5",
+      "diameterMm": 17.7,
+      "stockQty": 10,
+      "sortOrder": 4
+    },
+    {
+      "id": "cmx6o25g1000vnhd4hv60cfyc",
+      "productId": "cmx6o25g0000qnhd45wcx4kfq",
+      "usSize": "7.5",
+      "diameterMm": 17.7,
+      "stockQty": 10,
+      "sortOrder": 4
+    },
+    {
+      "id": "cmx6o25gb0018nhd48ejm7esi",
+      "productId": "cmx6o25gb0013nhd4zg9gj8uj",
+      "usSize": "7.5",
+      "diameterMm": 17.7,
+      "stockQty": 10,
+      "sortOrder": 4
+    },
+    {
+      "id": "cmx6o25gn001lnhd4ycku9u3v",
+      "productId": "cmx6o25gn001gnhd4a0pkksd8",
+      "usSize": "7.5",
+      "diameterMm": 17.7,
+      "stockQty": 10,
+      "sortOrder": 4
+    },
+    {
+      "id": "cmx6o25gy001xnhd4vmy88568",
+      "productId": "cmx6o25gx001snhd4m7v9wshd",
+      "usSize": "7.5",
+      "diameterMm": 17.7,
+      "stockQty": 10,
+      "sortOrder": 4
+    },
+    {
+      "id": "cmx6o25h9002anhd4zorvsw7g",
+      "productId": "cmx6o25h90025nhd4aduxm3ce",
+      "usSize": "7.5",
+      "diameterMm": 17.7,
+      "stockQty": 10,
+      "sortOrder": 4
+    },
+    {
+      "id": "cmx6o25hr002snhd4h8jfh9bi",
+      "productId": "cmx6o25hr002nnhd43k6flmih",
+      "usSize": "7.5",
+      "diameterMm": 17.7,
+      "stockQty": 10,
+      "sortOrder": 4
+    },
+    {
+      "id": "cmx6o25fq000inhd411fo6rkt",
+      "productId": "cmx6o25fq000cnhd4j6vnxw3e",
+      "usSize": "8",
+      "diameterMm": 18.1,
+      "stockQty": 12,
+      "sortOrder": 5
+    },
+    {
+      "id": "cmx6o25g1000wnhd43k3p3xt9",
+      "productId": "cmx6o25g0000qnhd45wcx4kfq",
+      "usSize": "8",
+      "diameterMm": 18.1,
+      "stockQty": 12,
+      "sortOrder": 5
+    },
+    {
+      "id": "cmx6o25gb0019nhd45jyxighg",
+      "productId": "cmx6o25gb0013nhd4zg9gj8uj",
+      "usSize": "8",
+      "diameterMm": 18.1,
+      "stockQty": 12,
+      "sortOrder": 5
+    },
+    {
+      "id": "cmx6o25gn001mnhd47p2q207a",
+      "productId": "cmx6o25gn001gnhd4a0pkksd8",
+      "usSize": "8",
+      "diameterMm": 18.1,
+      "stockQty": 12,
+      "sortOrder": 5
+    },
+    {
+      "id": "cmx6o25gy001ynhd4t6xj3lxq",
+      "productId": "cmx6o25gx001snhd4m7v9wshd",
+      "usSize": "8",
+      "diameterMm": 18.1,
+      "stockQty": 12,
+      "sortOrder": 5
+    },
+    {
+      "id": "cmx6o25h9002bnhd4nv1pykha",
+      "productId": "cmx6o25h90025nhd4aduxm3ce",
+      "usSize": "8",
+      "diameterMm": 18.1,
+      "stockQty": 12,
+      "sortOrder": 5
+    },
+    {
+      "id": "cmx6o25hr002tnhd4ntkiihih",
+      "productId": "cmx6o25hr002nnhd43k6flmih",
+      "usSize": "8",
+      "diameterMm": 18.1,
+      "stockQty": 12,
+      "sortOrder": 5
+    },
+    {
+      "id": "cmx6o25fq000jnhd4j62y880h",
+      "productId": "cmx6o25fq000cnhd4j6vnxw3e",
+      "usSize": "9",
+      "diameterMm": 18.9,
+      "stockQty": 8,
+      "sortOrder": 6
+    },
+    {
+      "id": "cmx6o25g1000xnhd4yfqdhqty",
+      "productId": "cmx6o25g0000qnhd45wcx4kfq",
+      "usSize": "9",
+      "diameterMm": 18.9,
+      "stockQty": 8,
+      "sortOrder": 6
+    },
+    {
+      "id": "cmx6o25gb001anhd4zn0h3xif",
+      "productId": "cmx6o25gb0013nhd4zg9gj8uj",
+      "usSize": "9",
+      "diameterMm": 18.9,
+      "stockQty": 8,
+      "sortOrder": 6
+    },
+    {
+      "id": "cmx6o25gn001nnhd4ljs1zbiy",
+      "productId": "cmx6o25gn001gnhd4a0pkksd8",
+      "usSize": "9",
+      "diameterMm": 18.9,
+      "stockQty": 8,
+      "sortOrder": 6
+    },
+    {
+      "id": "cmx6o25gy001znhd4y4bqaa0c",
+      "productId": "cmx6o25gx001snhd4m7v9wshd",
+      "usSize": "9",
+      "diameterMm": 18.9,
+      "stockQty": 8,
+      "sortOrder": 6
+    },
+    {
+      "id": "cmx6o25h9002cnhd43qhx358a",
+      "productId": "cmx6o25h90025nhd4aduxm3ce",
+      "usSize": "9",
+      "diameterMm": 18.9,
+      "stockQty": 8,
+      "sortOrder": 6
+    },
+    {
+      "id": "cmx6o25hr002unhd434pzjqs3",
+      "productId": "cmx6o25hr002nnhd43k6flmih",
+      "usSize": "9",
+      "diameterMm": 18.9,
+      "stockQty": 8,
+      "sortOrder": 6
+    },
+    {
+      "id": "cmx6o25fq000knhd434l0e60m",
+      "productId": "cmx6o25fq000cnhd4j6vnxw3e",
+      "usSize": "10",
+      "diameterMm": 19.8,
+      "stockQty": 6,
+      "sortOrder": 7
+    },
+    {
+      "id": "cmx6o25g1000ynhd4nzus9808",
+      "productId": "cmx6o25g0000qnhd45wcx4kfq",
+      "usSize": "10",
+      "diameterMm": 19.8,
+      "stockQty": 6,
+      "sortOrder": 7
+    },
+    {
+      "id": "cmx6o25gb001bnhd44lzjp6ri",
+      "productId": "cmx6o25gb0013nhd4zg9gj8uj",
+      "usSize": "10",
+      "diameterMm": 19.8,
+      "stockQty": 6,
+      "sortOrder": 7
+    },
+    {
+      "id": "cmx6o25gn001onhd4vpu5jf7g",
+      "productId": "cmx6o25gn001gnhd4a0pkksd8",
+      "usSize": "10",
+      "diameterMm": 19.8,
+      "stockQty": 6,
+      "sortOrder": 7
+    },
+    {
+      "id": "cmx6o25gy0020nhd4gp90z217",
+      "productId": "cmx6o25gx001snhd4m7v9wshd",
+      "usSize": "10",
+      "diameterMm": 19.8,
+      "stockQty": 6,
+      "sortOrder": 7
+    },
+    {
+      "id": "cmx6o25h9002dnhd4qafbhj8m",
+      "productId": "cmx6o25h90025nhd4aduxm3ce",
+      "usSize": "10",
+      "diameterMm": 19.8,
+      "stockQty": 6,
+      "sortOrder": 7
+    },
+    {
+      "id": "cmx6o25hr002vnhd4iq75gwip",
+      "productId": "cmx6o25hr002nnhd43k6flmih",
+      "usSize": "10",
+      "diameterMm": 19.8,
+      "stockQty": 6,
+      "sortOrder": 7
+    }
+  ],
+  "variants": [
+    {
+      "id": "cmx6o25fr000lnhd4wsr4ha3b",
+      "productId": "cmx6o25fq000cnhd4j6vnxw3e",
+      "name": "18K Gold Plated",
+      "sku": "INR-NOOR-GLD",
+      "priceDeltaBdt": 0,
+      "stockQty": 25,
+      "isActive": 1
+    },
+    {
+      "id": "cmx6o25fr000mnhd4dpmrq6yt",
+      "productId": "cmx6o25fq000cnhd4j6vnxw3e",
+      "name": "Rose Gold",
+      "sku": "INR-NOOR-RSG",
+      "priceDeltaBdt": 100,
+      "stockQty": 18,
+      "isActive": 1
+    },
+    {
+      "id": "cmx6o25fr000nnhd45jtxmt5r",
+      "productId": "cmx6o25fq000cnhd4j6vnxw3e",
+      "name": "Polished Silver",
+      "sku": "INR-NOOR-SLV",
+      "priceDeltaBdt": 0,
+      "stockQty": 22,
+      "isActive": 1
+    },
+    {
+      "id": "cmx6o25g1000znhd4zd8b53h6",
+      "productId": "cmx6o25g0000qnhd45wcx4kfq",
+      "name": "925 Silver Tone",
+      "sku": "INR-AYT-SLV",
+      "priceDeltaBdt": 0,
+      "stockQty": 15,
+      "isActive": 1
+    },
+    {
+      "id": "cmx6o25g10010nhd4u5f0o4dn",
+      "productId": "cmx6o25g0000qnhd45wcx4kfq",
+      "name": "Champagne Gold",
+      "sku": "INR-AYT-GLD",
+      "priceDeltaBdt": 250,
+      "stockQty": 12,
+      "isActive": 1
+    },
+    {
+      "id": "cmx6o25gb001cnhd4kxu1nf2w",
+      "productId": "cmx6o25gb0013nhd4zg9gj8uj",
+      "name": "Silver + Silver Pair",
+      "sku": "INR-SAF-SLV",
+      "priceDeltaBdt": 0,
+      "stockQty": 20,
+      "isActive": 1
+    },
+    {
+      "id": "cmx6o25gb001dnhd45k0ph2q7",
+      "productId": "cmx6o25gb0013nhd4zg9gj8uj",
+      "name": "Gold + Silver Pair",
+      "sku": "INR-SAF-MIX",
+      "priceDeltaBdt": 150,
+      "stockQty": 14,
+      "isActive": 1
+    },
+    {
+      "id": "cmx6o25gn001pnhd4dkhuv1uy",
+      "productId": "cmx6o25gn001gnhd4a0pkksd8",
+      "name": "Warm 18K Gold",
+      "sku": "INR-MEH-GLD",
+      "priceDeltaBdt": 0,
+      "stockQty": 18,
+      "isActive": 1
+    },
+    {
+      "id": "cmx6o25gy0021nhd4gj168msb",
+      "productId": "cmx6o25gx001snhd4m7v9wshd",
+      "name": "18K Gold Finish",
+      "sku": "INR-ZOY-GLD",
+      "priceDeltaBdt": 0,
+      "stockQty": 30,
+      "isActive": 1
+    },
+    {
+      "id": "cmx6o25gy0022nhd4g092sg03",
+      "productId": "cmx6o25gx001snhd4m7v9wshd",
+      "name": "Silver Rhodium",
+      "sku": "INR-ZOY-SLV",
+      "priceDeltaBdt": 0,
+      "stockQty": 25,
+      "isActive": 1
+    },
+    {
+      "id": "cmx6o25h9002enhd4hhqa4rhe",
+      "productId": "cmx6o25h90025nhd4aduxm3ce",
+      "name": "Classic Silver",
+      "sku": "INR-ALZ-SLV",
+      "priceDeltaBdt": 0,
+      "stockQty": 18,
+      "isActive": 1
+    },
+    {
+      "id": "cmx6o25hk002knhd4p9dxxb51",
+      "productId": "cmx6o25hk002hnhd4xikmoxn5",
+      "name": "Gold & White Enamel",
+      "sku": "INR-GUL-GLD",
+      "priceDeltaBdt": 0,
+      "stockQty": 22,
+      "isActive": 1
+    },
+    {
+      "id": "cmx6o25hr002wnhd4o9o5g84v",
+      "productId": "cmx6o25hr002nnhd43k6flmih",
+      "name": "Rose Gold Gift Edition",
+      "sku": "INR-GFT-RSG",
+      "priceDeltaBdt": 0,
+      "stockQty": 16,
+      "isActive": 1
+    }
+  ],
+  "settings": [
+    {
+      "key": "brand_contact",
+      "valueJson": "{\"whatsapp\":\"01881990054\",\"phone\":\"01881-990054\",\"address\":\"House: 8/J, Block D, Road 1, Bashundhara, Dhaka, Bangladesh, 1229\"}"
+    },
+    {
+      "key": "social_links",
+      "valueJson": "{\"handle\":\"@inara.rings\",\"facebook\":\"https://www.facebook.com/inara.rings\",\"instagram\":\"https://www.instagram.com/inara.rings\",\"tiktok\":\"https://www.tiktok.com/@inara.rings\"}"
+    },
+    {
+      "key": "trust_indicators",
+      "valueJson": "[{\"title\":\"Premium Finish\",\"subtitle\":\"Crafted for lasting shine & skin-safe wear\"},{\"title\":\"Personalized Engraving\",\"subtitle\":\"Names, special dates & true fingerprints\"},{\"title\":\"Nationwide Delivery\",\"subtitle\":\"Fast courier coverage across Bangladesh\"},{\"title\":\"Gift-Ready Packaging\",\"subtitle\":\"Signature INARA keepsake presentation\"}]"
+    },
+    {
+      "key": "delivery_charges",
+      "valueJson": "{\"dhakaBdt\":70,\"outsideDhakaBdt\":130,\"freeOverBdt\":5000}"
+    },
+    {
+      "key": "advance_payment_rule",
+      "valueJson": "{\"enabled\":true,\"mode\":\"FIXED\",\"amountBdt\":200,\"applyToCustomizableOnly\":true}"
+    },
+    {
+      "key": "payment_methods",
+      "valueJson": "{\"cod\":true,\"bkash\":true,\"nagad\":true,\"sslcommerz\":false}"
+    }
+  ]
+}

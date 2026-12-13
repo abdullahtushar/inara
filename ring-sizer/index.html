@@ -1,0 +1,553 @@
+<!doctype html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, viewport-fit=cover">
+  <meta name="theme-color" content="#080808">
+  <meta name="description" content="INARA-এর বাংলা আংটির মাপ নির্ণায়ক—কাগজ, আগে থেকে থাকা আংটি, নিজের জানা মাপ অথবা ব্যাংক কার্ড ক্যালিব্রেশন ব্যবহার করে US Ring Size জানুন।">
+  <meta property="og:title" content="INARA — Where Every Ring Tells a Story">
+  <meta property="og:description" content="INARA-এর বাংলা ডিজিটাল রিং সাইজার দিয়ে ঘরে বসেই নির্ভুল US Ring Size মাপুন।">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/inara-cover-banner.jpg">
+  <link rel="icon" type="image/png" href="assets/favicon.png">
+  <link rel="apple-touch-icon" href="assets/inara-logo.png">
+  <title>INARA — আংটির সঠিক মাপ খুঁজে নিন</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar" id="topbar" hidden>
+      <button class="icon-button" id="backButton" type="button" aria-label="পেছনে যান"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="m15 18-6-6 6-6"/></svg></button>
+      <div class="progress-wrap">
+        <div class="progress-copy"><span class="topbar-brand"><img class="topbar-logo" src="assets/inara-logo-transparent.png" alt="INARA" width="763" height="300" decoding="async"><span id="stepLabel">পদ্ধতি বেছে নিন</span></span><span id="calibrationBadge" class="calibration-badge">স্ক্রিন ক্যালিব্রেট হয়নি</span></div>
+        <div class="progress-track" aria-hidden="true"><span id="progressBar"></span></div>
+      </div>
+      <div class="topbar-right">
+        <a class="home-nav-pill" href="/" aria-label="Return to INARA Home">&#8592; Home</a>
+        <a class="top-contact" href="https://www.facebook.com/inara.rings" target="_blank" rel="noopener noreferrer" aria-label="Facebook-এ INARA-এর সঙ্গে যোগাযোগ করুন">f</a>
+      </div>
+    </header>
+
+    <main id="app" aria-live="polite">
+      <section class="screen hero-screen active" data-screen="welcome">
+        <a class="welcome-home-pill" href="/" aria-label="Return to INARA Home">&#8592; Home</a>
+        <div class="hero-orbit orbit-one"></div><div class="hero-orbit orbit-two"></div>
+        <div class="hero-content">
+          <img class="brand-logo" src="assets/inara-logo-transparent.png" alt="INARA" width="763" height="300" decoding="async" fetchpriority="high">
+          <p class="eyebrow">আপনার ব্যক্তিগত আংটির মাপ নির্দেশিকা</p>
+          <h1>আপনার আংটির <em>সঠিক মাপ</em> খুঁজে নিন</h1>
+          <p class="hero-copy">কাগজ, আপনার আংটি অথবা জানা মাপ—যেটি সহজ, সেটি ব্যবহার করে US Ring Size জানুন।</p>
+          <button class="button button-light" type="button" data-action="start"><span>মাপ নেওয়া শুরু করুন</span><svg aria-hidden="true" viewBox="0 0 24 24"><path d="m9 18 6-6-6-6"/></svg></button>
+          <a class="welcome-contact" href="https://www.facebook.com/inara.rings" target="_blank" rel="noopener noreferrer">Facebook-এ INARA-কে ফলো বা যোগাযোগ করুন</a>
+        </div>
+        <p class="hero-footnote">সুন্দর · ব্যক্তিগত · অবিস্মরণীয়</p>
+      </section>
+
+      <section class="screen light-screen" data-screen="method">
+        <div class="content method-content">
+          <p class="section-kicker">মাপ নেওয়ার পদ্ধতি</p>
+          <h2>আপনার আংটির সাইজ কীভাবে মাপবেন?</h2>
+          <p class="lede">আপনার সুবিধামতো একটি পদ্ধতি বেছে নিন।</p>
+          <div class="device-calibration-card" id="deviceCalibrationCard" hidden>
+            <div class="calibration-card-inner">
+              <div class="cal-status-row">
+                <span class="cal-status-pill ready">১:১ স্কেল সক্রিয়</span>
+                <span class="cal-date" id="methodCalDateText"></span>
+              </div>
+              <strong>আপনার ডিভাইসের মাপ সফলভাবে ক্যালিব্রেট হয়েছে।</strong>
+              <p>রুলার ও আংটির বৃত্তটি আপনার স্ক্রিনের সাথে ১:১ ফিজিক্যাল মাপে সেট আছে।</p>
+              <button class="button button-sm button-dark" type="button" data-action="choose-calibration">পুনরায় ক্যালিব্রেট করুন</button>
+            </div>
+          </div>
+          <div class="method-grid">
+            <button class="method-card" type="button" data-action="choose-paper">
+              <span class="method-number">০১</span><span class="method-icon paper-icon" aria-hidden="true"><i></i></span>
+              <span class="method-copy"><strong>কাগজের ফিতা দিয়ে মাপুন</strong><span>কাগজের ফিতা দিয়ে আঙুলের পরিধি মাপুন।</span></span>
+              <svg class="method-arrow" aria-hidden="true" viewBox="0 0 24 24"><path d="m9 18 6-6-6-6"/></svg>
+            </button>
+            <button class="method-card" type="button" data-action="choose-ring">
+              <span class="method-number">০২</span><span class="method-icon ring-icon" aria-hidden="true"><i></i></span>
+              <span class="method-copy"><strong>আগের আংটি দিয়ে মাপুন</strong><span>আংটির ভেতরের ব্যাস মিলিয়ে নিন।</span></span>
+              <svg class="method-arrow" aria-hidden="true" viewBox="0 0 24 24"><path d="m9 18 6-6-6-6"/></svg>
+            </button>
+            <button class="method-card" type="button" data-action="choose-manual">
+              <span class="method-number">০৩</span><span class="method-icon manual-icon" aria-hidden="true"><i>mm</i></span>
+              <span class="method-copy"><strong>নিজে মাপ লিখুন</strong><span>আপনার জানা পরিধি অথবা ব্যাস লিখুন।</span></span>
+              <svg class="method-arrow" aria-hidden="true" viewBox="0 0 24 24"><path d="m9 18 6-6-6-6"/></svg>
+            </button>
+            <button class="method-card calibration-method" type="button" data-action="choose-calibration">
+              <span class="method-number">০৪</span><span class="method-icon card-icon" aria-hidden="true"><i></i></span>
+              <span class="method-copy"><strong>ব্যাংক কার্ড দিয়ে স্ক্রিন ঠিক করুন</strong><span>কার্ডের সঙ্গে screen outline মিলিয়ে নিন।</span></span>
+              <svg class="method-arrow" aria-hidden="true" viewBox="0 0 24 24"><path d="m9 18 6-6-6-6"/></svg>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <section class="screen dark-screen fullscreen-calibration-modal" data-screen="calibration" id="calibrationModal" aria-label="ফুল-স্ক্রিন ব্যাংক কার্ড ক্যালিব্রেশন">
+        <div class="cal-modal-header">
+          <div class="card-orientation-switch-compact" role="group" aria-label="কার্ডের দিক">
+            <button class="active" type="button" data-action="set-card-orientation" data-value="horizontal">কার্ড আড়াআড়ি</button>
+            <button type="button" data-action="set-card-orientation" data-value="vertical">কার্ড খাড়া</button>
+          </div>
+          <button class="cal-exit-button" type="button" data-action="exit-calibration" aria-label="ক্যালিব্রেশন বন্ধ করুন">✕</button>
+        </div>
+
+        <div class="cal-modal-instruction-bar">
+          <p class="cal-micro-hint" id="cardOrientationInstruction">বাস্তব ব্যাংক কার্ডটি স্ক্রিনের কার্ডের ওপর রেখে ৪ পাশ মিলিয়ে নিন</p>
+        </div>
+
+        <div class="cal-modal-stage" id="calModalStage">
+          <div class="card-outline" id="cardOutline">
+            <img class="card-brand-logo" src="assets/inara-logo-transparent.png" alt="INARA" width="763" height="300" decoding="async">
+            <small>85.60 × 53.98 mm</small>
+          </div>
+        </div>
+
+        <div class="cal-modal-controls-wrap">
+          <div class="calibration-controls cal-controls-row">
+            <button class="round-button cal-round-btn" type="button" data-action="adjust-calibration" data-delta="-0.005" aria-label="কার্ডের outline ছোট করুন">−</button>
+            <input id="calibrationSlider" class="range cal-range" type="range" min="1.5" max="10" step="0.001" value="3.78" aria-label="স্ক্রিনের pixel-to-millimeter scale">
+            <button class="round-button cal-round-btn" type="button" data-action="adjust-calibration" data-delta="0.005" aria-label="কার্ডের outline বড় করুন">+</button>
+          </div>
+          <p class="live-measure cal-readout" id="calibrationReadout">কার্ডের outline বাস্তব কার্ডের সঙ্গে মিলিয়ে নিন</p>
+        </div>
+
+        <div class="cal-modal-footer">
+          <button class="button button-red cal-confirm-button" type="button" data-action="confirm-calibration">ক্যালিব্রেশন সম্পন্ন করুন</button>
+        </div>
+      </section>
+
+      <section class="screen dark-screen" data-screen="verification">
+        <div class="content measure-content verification-content">
+          <div class="measure-heading"><div><p class="section-kicker">ক্যালিব্রেশন যাচাই</p><h2>৫০ mm রেখাটি physical ruler দিয়ে মিলিয়ে নিন</h2></div><p>দুই প্রান্তের দূরত্ব বাস্তবে ঠিক ৫০ mm হলে calibration নিশ্চিত করুন। না মিললে আবার card calibration করুন।</p></div>
+          <div class="workbench verification-workbench">
+            <div class="calibration-success-banner" id="calibrationSuccessBanner">
+              <span class="success-icon">✓</span>
+              <div>
+                <strong>আপনার ডিভাইসের মাপ সফলভাবে ক্যালিব্রেট হয়েছে।</strong>
+                <p id="calibrationDetails">স্ট্যাটাস: <span id="calibrationStatusText">১:১ স্কেল সক্রিয়</span> · সর্বশেষ ক্যালিব্রেশন: <span id="calibrationDateText">আজ</span></p>
+              </div>
+            </div>
+            <div class="calibrated-status preview" id="verificationScaleStatus"><span></span><b>যাচাই বাকি</b></div>
+            <div class="verification-scroll"><div class="verification-line" id="verificationLine" aria-label="৫০ মিলিমিটার verification line"></div></div>
+            <p class="live-measure">Physical ruler-এ <strong>০ থেকে ৫০ mm</strong> মিলিয়ে দেখুন</p>
+            <div class="verification-actions">
+              <button class="button button-red" type="button" data-action="confirm-verification">মাপ ঠিক আছে</button>
+              <button class="button button-dark" type="button" data-action="recalibrate">আবার ক্যালিব্রেট করুন</button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="screen light-screen" data-screen="paper-guide">
+        <div class="content split-layout guide-layout">
+          <div class="instruction-panel light-panel">
+            <p class="section-kicker">কাগজের ফিতা · ধাপ ১</p>
+            <h2>শুধু একটি কাগজের ফিতা দিয়ে আঙুলের মাপ নিন</h2>
+            <ol class="steps-list dark-steps">
+              <li>একটি সরু কাগজের ফিতা নিন।</li>
+              <li>আঙুলের গোড়ায় ফিতাটি পেঁচিয়ে নিন।</li>
+              <li>দুই প্রান্ত যেখানে মিলেছে সেখানে দাগ দিন।</li>
+              <li>কাগজটি খুলে সমান করে রাখুন।</li>
+              <li>ফোনের স্ক্রিনে দেখানো ডিজিটাল রুলারের ওপর কাগজটি রাখুন।</li>
+              <li>রুলারের সাহায্যে কাগজের দৈর্ঘ্য মাপুন।</li>
+              <li>মাপটি নিশ্চিত করুন।</li>
+            </ol>
+            <div class="warning-note">কাগজটি খুব টাইট বা ঢিলা করবেন না। একই আঙুলে ২–৩ বার মাপ নিন।</div>
+          </div>
+          <div class="paper-illustration" aria-hidden="true"><div class="finger"><span class="paper-loop"></span><i class="paper-mark"></i></div><p>যেখানে দুই প্রান্ত মিলেছে সেখানে দাগ দিন</p></div>
+          <button class="button button-dark wide-action" type="button" data-action="paper-next"><span>এবার screen ruler-এ মাপুন</span><svg aria-hidden="true" viewBox="0 0 24 24"><path d="m9 18 6-6-6-6"/></svg></button>
+        </div>
+      </section>
+
+      <section class="screen dark-screen" data-screen="paper-ruler">
+        <div class="content measure-content paper-measure-content">
+          <div class="tutorial-header">
+            <p class="section-kicker">কাগজের ফিতা দিয়ে মাপ নেওয়ার সম্পূর্ণ গাইড</p>
+            <h2>আসুন, সহজেই আপনার আঙুলের মাপ বের করি</h2>
+            <p class="lede">একটি কাগজের ফিতা এবং আমাদের ডিজিটাল রুলার ব্যবহার করে ঘরে বসেই আপনার আংটির সাইজ জেনে নিন।</p>
+          </div>
+
+          <!-- 4 Illustrated Steps Tutorial -->
+          <div class="tutorial-grid">
+            <!-- Step 1 -->
+            <div class="tutorial-card">
+              <div class="tutorial-badge">ধাপ ০১</div>
+              <div class="tutorial-svg-wrap">
+                <svg viewBox="0 0 320 200" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid meet" aria-label="ধাপ ১: আঙুলে কাগজ পেঁচিয়ে নিন">
+                  <defs>
+                    <radialGradient id="bgGrad1" cx="50%" cy="50%" r="50%">
+                      <stop offset="0%" stop-color="#2a1417"/>
+                      <stop offset="100%" stop-color="#0e0607"/>
+                    </radialGradient>
+                    <linearGradient id="skinGrad1" x1="0%" y1="0%" x2="100%" y2="0%">
+                      <stop offset="0%" stop-color="#bb795c"/>
+                      <stop offset="25%" stop-color="#e2a78b"/>
+                      <stop offset="65%" stop-color="#f5caa9"/>
+                      <stop offset="85%" stop-color="#dc997c"/>
+                      <stop offset="100%" stop-color="#a66245"/>
+                    </linearGradient>
+                    <linearGradient id="nailGrad1" x1="0%" y1="0%" x2="0%" y2="100%">
+                      <stop offset="0%" stop-color="#fae3dc"/>
+                      <stop offset="100%" stop-color="#e9bfb1"/>
+                    </linearGradient>
+                    <linearGradient id="paperGrad1" x1="0%" y1="0%" x2="0%" y2="100%">
+                      <stop offset="0%" stop-color="#ffffff"/>
+                      <stop offset="50%" stop-color="#fdfbf7"/>
+                      <stop offset="100%" stop-color="#eae4dc"/>
+                    </linearGradient>
+                    <filter id="shadow1" x="-10%" y="-10%" width="130%" height="130%">
+                      <feDropShadow dx="0" dy="4" stdDeviation="4" flood-color="#000" flood-opacity="0.45"/>
+                    </filter>
+                  </defs>
+                  <rect width="320" height="200" fill="url(#bgGrad1)"/>
+                  <path d="M 125 200 C 123 150 120 90 124 55 C 127 25 140 12 160 12 C 180 12 193 25 196 55 C 200 90 197 150 195 200 Z" fill="url(#skinGrad1)"/>
+                  <path d="M 140 24 C 140 18 150 16 160 16 C 170 16 180 18 180 24 C 180 38 178 46 160 46 C 142 46 140 38 140 24 Z" fill="url(#nailGrad1)" stroke="#d99b82" stroke-width="0.75"/>
+                  <path d="M 134 85 Q 160 88 186 85 M 138 90 Q 160 93 182 90" stroke="#ab684e" stroke-width="1.2" fill="none" opacity="0.6" stroke-linecap="round"/>
+                  <path d="M 132 135 Q 160 138 188 135 M 136 140 Q 160 143 184 140" stroke="#ab684e" stroke-width="1.2" fill="none" opacity="0.6" stroke-linecap="round"/>
+                  <path d="M 120 152 Q 160 162 200 152 L 202 172 Q 160 182 118 172 Z" fill="#6d3928" opacity="0.4"/>
+                  <path d="M 100 165 C 120 160 140 156 160 156 C 185 156 205 160 225 166 L 222 186 C 205 180 185 176 160 176 C 138 176 118 180 98 185 Z" fill="url(#paperGrad1)" stroke="#d4ccc4" stroke-width="1" filter="url(#shadow1)"/>
+                  <path d="M 85 168 Q 72 176 86 185" stroke="#e1263c" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+                  <polygon points="88,181 88,189 80,186" fill="#e1263c"/>
+                  <path d="M 235 168 Q 248 176 234 185" stroke="#e1263c" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+                  <polygon points="232,181 232,189 240,186" fill="#e1263c"/>
+                  <rect x="60" y="14" width="200" height="22" rx="11" fill="rgba(0,0,0,0.6)" stroke="#b81224" stroke-width="1"/>
+                  <text x="160" y="29" font-family="'Hind Siliguri', sans-serif" font-size="10.5" fill="#fff" text-anchor="middle" font-weight="600">চারপাশ দিয়ে পেঁচান (আংটির মতো)</text>
+                </svg>
+              </div>
+              <div class="tutorial-body">
+                <strong>আঙুলে কাগজ পেঁচিয়ে নিন</strong>
+                <p>একটি সরু কাগজের ফিতা আপনার আঙুলের গোড়ায় চারপাশ দিয়ে পেঁচিয়ে নিন।</p>
+                <small class="tutorial-note">ফিতাটি আঙুলের দৈর্ঘ্য বরাবর নয়, চারপাশ দিয়ে আংটির মতো স্বাভাবিকভাবে পেঁচান।</small>
+              </div>
+            </div>
+
+            <!-- Step 2 -->
+            <div class="tutorial-card">
+              <div class="tutorial-badge">ধাপ ০২</div>
+              <div class="tutorial-svg-wrap">
+                <svg viewBox="0 0 320 200" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid meet" aria-label="ধাপ ২: মিলিত স্থানে দাগ দিন">
+                  <defs>
+                    <radialGradient id="bgGrad2" cx="50%" cy="50%" r="50%">
+                      <stop offset="0%" stop-color="#2a1417"/>
+                      <stop offset="100%" stop-color="#0e0607"/>
+                    </radialGradient>
+                    <linearGradient id="skinGrad2" x1="0%" y1="0%" x2="100%" y2="0%">
+                      <stop offset="0%" stop-color="#bb795c"/>
+                      <stop offset="30%" stop-color="#e2a78b"/>
+                      <stop offset="65%" stop-color="#f5caa9"/>
+                      <stop offset="100%" stop-color="#a66245"/>
+                    </linearGradient>
+                    <linearGradient id="paperGrad2" x1="0%" y1="0%" x2="0%" y2="100%">
+                      <stop offset="0%" stop-color="#ffffff"/>
+                      <stop offset="100%" stop-color="#eae4dc"/>
+                    </linearGradient>
+                    <linearGradient id="penBody" x1="0%" y1="0%" x2="100%" y2="100%">
+                      <stop offset="0%" stop-color="#2c2c2c"/>
+                      <stop offset="50%" stop-color="#4a4a4a"/>
+                      <stop offset="100%" stop-color="#141414"/>
+                    </linearGradient>
+                    <filter id="shadow2" x="-10%" y="-10%" width="130%" height="130%">
+                      <feDropShadow dx="0" dy="4" stdDeviation="4" flood-color="#000" flood-opacity="0.45"/>
+                    </filter>
+                  </defs>
+                  <rect width="320" height="200" fill="url(#bgGrad2)"/>
+                  <path d="M 110 200 C 110 130 112 80 115 50 C 118 35 130 30 155 30 C 180 30 192 35 195 50 C 198 80 200 130 200 200 Z" fill="url(#skinGrad2)"/>
+                  <path d="M 108 120 Q 155 132 202 120 L 202 152 Q 155 164 108 152 Z" fill="url(#paperGrad2)" stroke="#cfc7be" stroke-width="1" filter="url(#shadow2)"/>
+                  <path d="M 135 125 L 175 125 L 170 157 L 130 157 Z" fill="#ffffff" stroke="#c0b7ad" stroke-width="1"/>
+                  <line x1="152" y1="120" x2="152" y2="162" stroke="#e1263c" stroke-width="3" stroke-linecap="round"/>
+                  <circle cx="152" cy="141" r="22" fill="none" stroke="#e1263c" stroke-width="1.8" stroke-dasharray="3,3"/>
+                  <circle cx="152" cy="141" r="4" fill="#e1263c"/>
+                  <g transform="translate(152, 141) rotate(-35)">
+                    <polygon points="0,0 -3,-12 3,-12" fill="#c0c0c0"/>
+                    <polygon points="0,0 -1,-4 1,-4" fill="#e1263c"/>
+                    <rect x="-4" y="-18" width="8" height="6" fill="#b81224"/>
+                    <rect x="-5" y="-110" width="10" height="92" rx="2" fill="url(#penBody)"/>
+                    <rect x="-2" y="-110" width="4" height="92" fill="#666666" opacity="0.4"/>
+                  </g>
+                  <rect x="50" y="14" width="220" height="22" rx="11" fill="rgba(0,0,0,0.6)" stroke="#b81224" stroke-width="1"/>
+                  <text x="160" y="29" font-family="'Hind Siliguri', sans-serif" font-size="10.5" fill="#fff" text-anchor="middle" font-weight="600">মিলিত বিন্দুতে স্পষ্ট দাগ দিন</text>
+                </svg>
+              </div>
+              <div class="tutorial-body">
+                <strong>মিলিত স্থানে দাগ দিন</strong>
+                <p>কাগজের দুই প্রান্ত যেখানে মিলেছে, সেখানে কলম দিয়ে একটি দাগ দিন।</p>
+                <small class="tutorial-note">দাগটি যেন স্পষ্ট ও নিখুঁতভাবে মিলিত সংযোগ বিন্দুতে হয়।</small>
+              </div>
+            </div>
+
+            <!-- Step 3 -->
+            <div class="tutorial-card">
+              <div class="tutorial-badge">ধাপ ০৩</div>
+              <div class="tutorial-svg-wrap">
+                <svg viewBox="0 0 320 200" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid meet" aria-label="ধাপ ৩: কাগজটি খুলে সোজা করুন">
+                  <defs>
+                    <radialGradient id="bgGrad3" cx="50%" cy="50%" r="50%">
+                      <stop offset="0%" stop-color="#2a1417"/>
+                      <stop offset="100%" stop-color="#0e0607"/>
+                    </radialGradient>
+                    <linearGradient id="paperGrad3" x1="0%" y1="0%" x2="0%" y2="100%">
+                      <stop offset="0%" stop-color="#ffffff"/>
+                      <stop offset="100%" stop-color="#f0ebe3"/>
+                    </linearGradient>
+                    <filter id="shadow3" x="-5%" y="-10%" width="115%" height="135%">
+                      <feDropShadow dx="0" dy="4" stdDeviation="5" flood-color="#000" flood-opacity="0.5"/>
+                    </filter>
+                  </defs>
+                  <rect width="320" height="200" fill="url(#bgGrad3)"/>
+                  <line x1="20" y1="130" x2="300" y2="130" stroke="rgba(255,255,255,0.08)" stroke-width="1"/>
+                  <rect x="35" y="70" width="180" height="34" fill="url(#paperGrad3)" stroke="#cfc7be" stroke-width="1" filter="url(#shadow3)"/>
+                  <rect x="215" y="70" width="70" height="34" fill="#dfd8ce" stroke="#cfc7be" stroke-width="1" opacity="0.6"/>
+                  <line x1="35" y1="58" x2="35" y2="116" stroke="#151210" stroke-width="2.5"/>
+                  <circle cx="35" cy="58" r="3" fill="#151210"/>
+                  <text x="35" y="50" font-family="'Hind Siliguri', sans-serif" font-size="11" fill="#fff" text-anchor="middle" font-weight="700">শুরু (০)</text>
+                  <line x1="215" y1="58" x2="215" y2="116" stroke="#e1263c" stroke-width="3"/>
+                  <circle cx="215" cy="58" r="3" fill="#e1263c"/>
+                  <text x="215" y="50" font-family="'Hind Siliguri', sans-serif" font-size="11" fill="#e1263c" text-anchor="middle" font-weight="700">কলমের দাগ</text>
+                  <line x1="42" y1="135" x2="208" y2="135" stroke="#e1263c" stroke-width="1.8"/>
+                  <polygon points="42,135 48,131 48,139" fill="#e1263c"/>
+                  <polygon points="208,135 202,131 202,139" fill="#e1263c"/>
+                  <rect x="68" y="148" width="115" height="22" rx="6" fill="#1f090b" stroke="#b81224" stroke-width="1"/>
+                  <text x="125" y="163" font-family="'Hind Siliguri', sans-serif" font-size="10.5" fill="#fff" text-anchor="middle" font-weight="600">আঙুলের পরিধি (Circumference)</text>
+                  <rect x="50" y="14" width="220" height="22" rx="11" fill="rgba(0,0,0,0.6)" stroke="#b81224" stroke-width="1"/>
+                  <text x="160" y="29" font-family="'Hind Siliguri', sans-serif" font-size="10.5" fill="#fff" text-anchor="middle" font-weight="600">কাগজ সোজা করে সমান রাখুন</text>
+                </svg>
+              </div>
+              <div class="tutorial-body">
+                <strong>কাগজটি খুলে সোজা করুন</strong>
+                <p>কাগজটি খুলে সমান করে রাখুন। শুরু থেকে দাগ পর্যন্ত অংশটিই আপনার আঙুলের পরিধি।</p>
+                <small class="tutorial-note">কাগজ কুঁচকে রাখবেন না, একদম সমান সমতল পৃষ্ঠে রাখুন।</small>
+              </div>
+            </div>
+
+            <!-- Step 4 -->
+            <div class="tutorial-card">
+              <div class="tutorial-badge">ধাপ ০৪</div>
+              <div class="tutorial-svg-wrap">
+                <svg viewBox="0 0 320 200" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid meet" aria-label="ধাপ ৪: ডিজিটাল রুলারে মাপ নিন">
+                  <defs>
+                    <radialGradient id="bgGrad4" cx="50%" cy="50%" r="50%">
+                      <stop offset="0%" stop-color="#2a1417"/>
+                      <stop offset="100%" stop-color="#0e0607"/>
+                    </radialGradient>
+                    <linearGradient id="phoneGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+                      <stop offset="0%" stop-color="#222"/>
+                      <stop offset="100%" stop-color="#0a0a0a"/>
+                    </linearGradient>
+                    <linearGradient id="rulerGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+                      <stop offset="0%" stop-color="#ffffff"/>
+                      <stop offset="100%" stop-color="#f6f1ec"/>
+                    </linearGradient>
+                    <filter id="shadow4" x="-5%" y="-10%" width="115%" height="135%">
+                      <feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#000" flood-opacity="0.5"/>
+                    </filter>
+                  </defs>
+                  <rect width="320" height="200" fill="url(#bgGrad4)"/>
+                  <rect x="25" y="25" width="270" height="150" rx="18" fill="url(#phoneGrad)" stroke="#3d3738" stroke-width="2"/>
+                  <rect x="35" y="35" width="250" height="130" rx="8" fill="#120607"/>
+                  <g transform="translate(45, 60)">
+                    <rect x="0" y="0" width="230" height="60" rx="4" fill="url(#rulerGrad)" stroke="#151210" stroke-width="1"/>
+                    <line x1="10" y1="0" x2="10" y2="18" stroke="#151210" stroke-width="1.5"/>
+                    <text x="10" y="27" font-family="'Hind Siliguri', sans-serif" font-size="8" fill="#151210" text-anchor="middle" font-weight="700">0</text>
+                    <line x1="38" y1="0" x2="38" y2="14" stroke="#151210" stroke-width="1"/>
+                    <text x="38" y="25" font-family="'Hind Siliguri', sans-serif" font-size="7" fill="#151210" text-anchor="middle">1</text>
+                    <line x1="66" y1="0" x2="66" y2="14" stroke="#151210" stroke-width="1"/>
+                    <text x="66" y="25" font-family="'Hind Siliguri', sans-serif" font-size="7" fill="#151210" text-anchor="middle">2</text>
+                    <line x1="94" y1="0" x2="94" y2="14" stroke="#151210" stroke-width="1"/>
+                    <text x="94" y="25" font-family="'Hind Siliguri', sans-serif" font-size="7" fill="#151210" text-anchor="middle">3</text>
+                    <line x1="122" y1="0" x2="122" y2="14" stroke="#151210" stroke-width="1"/>
+                    <text x="122" y="25" font-family="'Hind Siliguri', sans-serif" font-size="7" fill="#151210" text-anchor="middle">4</text>
+                    <line x1="150" y1="0" x2="150" y2="14" stroke="#151210" stroke-width="1"/>
+                    <text x="150" y="25" font-family="'Hind Siliguri', sans-serif" font-size="7" fill="#151210" text-anchor="middle">5</text>
+                    <line x1="162" y1="0" x2="162" y2="22" stroke="#b81224" stroke-width="1.8"/>
+                    <line x1="178" y1="0" x2="178" y2="14" stroke="#151210" stroke-width="1"/>
+                    <text x="178" y="25" font-family="'Hind Siliguri', sans-serif" font-size="7" fill="#151210" text-anchor="middle">6</text>
+                    <line x1="206" y1="0" x2="206" y2="14" stroke="#151210" stroke-width="1"/>
+                    <text x="206" y="25" font-family="'Hind Siliguri', sans-serif" font-size="7" fill="#151210" text-anchor="middle">7</text>
+                    <rect x="10" y="32" width="152" height="22" fill="#ffffff" stroke="#c0b5ab" stroke-width="0.8" opacity="0.95" filter="url(#shadow4)"/>
+                    <rect x="162" y="32" width="40" height="22" fill="#e2dcd4" stroke="#c0b5ab" stroke-width="0.8" opacity="0.5"/>
+                    <line x1="10" y1="0" x2="10" y2="54" stroke="#151210" stroke-width="1.8"/>
+                    <line x1="162" y1="0" x2="162" y2="54" stroke="#e1263c" stroke-width="2.5"/>
+                  </g>
+                  <g transform="translate(165, 30)">
+                    <rect x="-10" y="0" width="105" height="26" rx="6" fill="#b81224" stroke="#fff" stroke-width="1"/>
+                    <polygon points="42,26 42,32 48,26" fill="#b81224"/>
+                    <text x="42" y="17" font-family="'Hind Siliguri', sans-serif" font-size="12" fill="#fff" text-anchor="middle" font-weight="700">মাপ: ৫৪.৪ mm</text>
+                  </g>
+                  <text x="160" y="156" font-family="'Hind Siliguri', sans-serif" font-size="10" fill="#c8bfc0" text-anchor="middle">রুলারের ০ থেকে দাগ পর্যন্ত = আপনার পরিধি</text>
+                </svg>
+              </div>
+              <div class="tutorial-body">
+                <strong>ডিজিটাল রুলারে মাপ নিন</strong>
+                <p>ফোনের স্ক্রিনে দেখানো ডিজিটাল রুলারের ওপর কাগজটি রাখুন। শূন্য থেকে দাগ পর্যন্ত মাপটি পড়ুন।</p>
+                <div class="tutorial-reading-badge">উদাহরণ রিডিং: <b>৫৪.৪ mm</b></div>
+                <small class="tutorial-note">এই মাপটি আপনার আঙুলের চারপাশের পরিধি।</small>
+              </div>
+            </div>
+          </div>
+
+          <!-- Section 2: Interactive 5.5-inch Ruler Workbench -->
+          <div class="workbench ruler-workbench">
+            <div class="ruler-workbench-header">
+              <p class="section-kicker">ইন্টারেক্টিভ ডিজিটাল রুলার (৫.৫ ইঞ্চি / ১৩৯.৭০ mm)</p>
+              <h3>স্ক্রিনে কাগজ রেখে লাল মার্কার দিয়ে মাপ মেলান</h3>
+              <p>কাগজের বাঁ দিক <b>০</b>-তে রাখুন এবং দাগটি লাল মার্কারের সাথে মিলিয়ে নিন।</p>
+            </div>
+            <div class="calibrated-status" id="rulerScaleStatus"><span></span><b>ক্যালিব্রেশন প্রয়োজন</b></div>
+            <div class="calibration-required" id="paperCalibrationPrompt">
+              <p>সঠিক physical মাপ পেতে আগে ব্যাংক কার্ড দিয়ে screen calibration করুন।</p>
+              <button class="button button-dark" type="button" data-action="open-calibration" data-return="paper-ruler">স্ক্রিন ক্যালিব্রেট করুন</button>
+            </div>
+            <div class="ruler-scroll" id="rulerScroll"><div class="screen-ruler" id="screenRuler"><div class="ruler-marker" id="rulerMarker"><span></span></div></div></div>
+            <div class="ten-mm-row"><span>১০ mm যাচাই</span><div class="ten-mm-check" id="tenMmCheck"><i></i><b>১০ mm</b></div></div>
+            
+            <!-- Multi-unit live readout -->
+            <div class="triple-readout">
+              <div class="unit-box primary">
+                <span>মিলিমিটার (mm)</span>
+                <strong id="paperValue">৫৪.৪০ mm</strong>
+              </div>
+              <div class="unit-box">
+                <span>সেন্টিমিটার (cm)</span>
+                <strong id="paperValueCm">৫.৪৪ cm</strong>
+              </div>
+              <div class="unit-box">
+                <span>ইঞ্চি (inch)</span>
+                <strong id="paperValueInch">২.১৪ in</strong>
+              </div>
+            </div>
+
+            <div class="adjust-controls">
+              <button class="square-button" type="button" data-action="adjust-paper" data-delta="-0.1" aria-label="মাপ কমান">−</button>
+              <input id="paperSlider" class="range" type="range" min="44.2" max="69.7" step="0.05" value="54.4" aria-label="কাগজের দৈর্ঘ্য">
+              <button class="square-button" type="button" data-action="adjust-paper" data-delta="0.1" aria-label="মাপ বাড়ান">+</button>
+            </div>
+            <p class="fine-hint">Slider ধীরে সরিয়ে ০.০৫ mm করে সূক্ষ্মভাবে মিলাতে পারবেন।</p>
+            <button class="button button-red full" id="confirmPaperButton" type="button" data-action="confirm-paper">মাপ নিশ্চিত করুন</button>
+          </div>
+
+          <!-- Section 3: Example Measurement Card -->
+          <div class="measurement-example-card">
+            <div class="example-header">
+              <span class="example-pill">নমুনা উদাহরণ (Example Demonstration)</span>
+              <small>এটি আপনার মাপের নমুনা; আপনার আঙুলের প্রকৃত মাপ নয়</small>
+            </div>
+            <div class="example-grid">
+              <div>
+                <span>কাগজের ফিতার দৈর্ঘ্য (পরিধি)</span>
+                <strong>৫৪.৪০ mm</strong>
+              </div>
+              <div>
+                <span>হিসাবকৃত ভেতরের ব্যাস</span>
+                <strong>১৭.৩২ mm</strong>
+              </div>
+              <div>
+                <span>প্রস্তাবিত সাইজ</span>
+                <strong>US 7</strong>
+              </div>
+            </div>
+            <p class="example-footer">ব্যাখ্যা: ৫৪.৪০ mm পরিধি হলে আংটির ব্যাস হবে ১৭.৩২ mm (৫৪.৪০ ÷ ৩.১৪১৬), যা স্ট্যান্ডার্ড রেফারেন্স চার্ট অনুযায়ী আনুমানিক US 7 সাইজ।</p>
+          </div>
+
+          <!-- Section 4: Measurement Tips Card -->
+          <div class="measurement-tips-card">
+            <div class="tips-header">
+              <svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><line x1="12" y1="16" x2="12" y2="12"/><line x1="12" y1="8" x2="12.01" y2="8"/></svg>
+              <strong>নির্ভুল মাপের জন্য বিশেষ পরামর্শ</strong>
+            </div>
+            <ul class="tips-list">
+              <li>কাগজ খুব বেশি টাইট করবেন না।</li>
+              <li>কাগজ যেন আঙুলে স্বাভাবিকভাবে বসে।</li>
+              <li>দিনের শেষে মাপ নেওয়া ভালো।</li>
+              <li>একই আঙুলের মাপ ২–৩ বার নিন।</li>
+              <li>দাগটি যেন স্পষ্ট হয়।</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section class="screen dark-screen" data-screen="ring">
+        <div class="content split-layout ring-layout">
+          <div class="instruction-panel">
+            <p class="section-kicker">আগের আংটি দিয়ে</p>
+            <h2>আংটির ভেতরের কিনারা screen circle-এর সঙ্গে মিলিয়ে নিন</h2>
+            <ol class="steps-list">
+              <li>ভালোভাবে ফিট হয় এমন একটি আংটি নিন।</li>
+              <li>আংটিটি screen circle-এর ওপর সমানভাবে রাখুন।</li>
+              <li><b>+</b>, <b>−</b> অথবা slider দিয়ে circle ছোট-বড় করুন।</li>
+              <li>আংটির <b>ভেতরের কিনারা</b> রঙিন বৃত্তের কিনারার সঙ্গে মিলিয়ে নিন, যাতে ভেতরে কোনো সাদা ফাঁকা না থাকে।</li>
+            </ol>
+            <div class="warning-note dark-warning">আংটির বাইরের কিনারা মিলাবেন না। বাঁকা বা চওড়া band মাপে প্রভাব ফেলতে পারে।</div>
+          </div>
+          <div class="workbench ring-workbench">
+            <div class="calibrated-status" id="ringScaleStatus"><span></span><b>ক্যালিব্রেশন প্রয়োজন</b></div>
+            <div class="calibration-required" id="ringCalibrationPrompt">
+              <p>সঠিক physical মাপের circle পেতে আগে screen calibration করুন।</p>
+              <button class="button button-dark" type="button" data-action="open-calibration" data-return="ring">স্ক্রিন ক্যালিব্রেট করুন</button>
+            </div>
+            <div class="circle-stage"><div class="measure-circle" id="measureCircle"><span>INNER EDGE</span></div></div>
+            <div class="ten-mm-row"><span>১০ mm যাচাই</span><div class="ten-mm-check" id="ringTenMmCheck"><i></i><b>১০ mm</b></div></div>
+            <div class="dual-readout"><div><span>ভেতরের ব্যাস</span><strong id="ringDiameterValue">১৭.৩৫ mm</strong></div><div><span>পরিধি</span><strong id="ringCircumferenceValue">৫৪.৫১ mm</strong></div></div>
+            <div class="adjust-controls">
+              <button class="square-button" type="button" data-action="adjust-ring" data-delta="-0.05" aria-label="বৃত্ত ছোট করুন">−</button>
+              <input id="ringSlider" class="range" type="range" min="14.1" max="22.2" step="0.01" value="17.35" aria-label="আংটির ভেতরের ব্যাস">
+              <button class="square-button" type="button" data-action="adjust-ring" data-delta="0.05" aria-label="বৃত্ত বড় করুন">+</button>
+            </div>
+            <button class="button button-red full" id="confirmRingButton" type="button" data-action="confirm-ring">মাপ নিশ্চিত করুন</button>
+          </div>
+        </div>
+      </section>
+
+      <section class="screen light-screen" data-screen="manual">
+        <div class="content split-layout manual-layout">
+          <div class="instruction-panel light-panel">
+            <p class="section-kicker">নিজে মাপ লিখুন</p>
+            <h2>আপনার জানা মাপটি লিখুন</h2>
+            <p class="lede">আঙুলের পরিধি এবং আংটির ভেতরের ব্যাস এক নয়। আগে কোন মাপটি লিখছেন সেটি বেছে নিন।</p>
+            <div class="manual-tabs" role="group" aria-label="মাপের ধরন">
+              <button class="active" type="button" data-action="set-manual-type" data-value="circumference">আঙুলের পরিধি</button>
+              <button type="button" data-action="set-manual-type" data-value="diameter">আংটির ভেতরের ব্যাস</button>
+            </div>
+            <ol class="steps-list dark-steps" id="manualInstructions"><li>কাগজের ফিতা আঙুলে পেঁচিয়ে দুই দাগের মধ্যবর্তী দৈর্ঘ্য লিখুন।</li><li>মাপটি খুব টাইট বা ঢিলা করবেন না।</li></ol>
+          </div>
+          <form class="workbench manual-workbench" id="manualForm" novalidate>
+            <div class="workbench-label"><span></span><span id="manualBadge">আঙুলের পরিধি</span></div>
+            <label class="input-label" for="manualInput" id="manualLabel">আপনার আঙুলের চারপাশের মাপ লিখুন</label>
+            <div class="localized-input"><input id="manualInput" type="text" inputmode="decimal" placeholder="যেমন: ৫৪.৪" autocomplete="off"><span id="manualUnitLabel">mm</span></div>
+            <div class="unit-switch" role="group" aria-label="মাপের একক">
+              <button class="active" type="button" data-action="set-manual-unit" data-value="mm">mm</button>
+              <button type="button" data-action="set-manual-unit" data-value="cm">cm</button>
+              <button type="button" data-action="set-manual-unit" data-value="inch">inch</button>
+            </div>
+            <p class="helper-text" id="manualHelp">যেমন: ৫৪.৪ mm, ৫.৪৪ cm বা ২.১৪ inch</p>
+            <p class="input-error" id="manualError" hidden></p>
+            <button class="button button-dark full" type="submit">আমার US Size দেখুন</button>
+          </form>
+        </div>
+      </section>
+
+      <section class="screen result-screen" data-screen="result">
+        <div class="result-orbit one"></div><div class="result-orbit two"></div>
+        <div class="content result-content">
+          <img class="result-logo" src="assets/inara-logo-transparent.png" alt="INARA" width="763" height="300" decoding="async" loading="lazy">
+          <p class="result-kicker">আপনার সম্ভাব্য আংটির সাইজ</p>
+          <div class="size-result"><small>US</small><strong id="resultSize">7</strong></div>
+          <p class="fit-message" id="resultSentence">আপনার দেওয়া মাপ অনুযায়ী সবচেয়ে কাছের সাইজ হলো US 7।</p>
+          <div class="result-stats"><div><span>আঙুলের পরিধি</span><strong id="resultCircumference">৫৪.৪০ মিমি</strong></div><div><span>ভেতরের ব্যাস</span><strong id="resultDiameter">১৭.৩২ মিমি</strong></div><div><span>প্রস্তাবিত সাইজ</span><strong id="resultRecommended">US 7</strong></div></div>
+          <p class="result-method" id="resultMethod">পদ্ধতি: কাগজের ফিতা + screen ruler</p>
+          <div class="result-actions"><button class="button button-red full" id="returnToProductBtn" type="button" data-action="return-to-product" hidden>এই সাইজ প্রোডাক্টে ব্যবহার করুন</button><a class="button button-red full" id="orderFacebookBtn" href="https://www.facebook.com/inara.rings" target="_blank" rel="noopener noreferrer">এই সাইজে আংটি অর্ডার করুন</a><button class="button result-secondary" type="button" data-action="share">ফলাফল শেয়ার করুন</button><button class="button result-secondary" type="button" data-action="measure-again">আবার মাপ নিন</button><a class="button result-secondary" href="/">হোমে ফিরে যান (Home)</a></div>
+          <a class="result-contact" href="https://www.facebook.com/inara.rings" target="_blank" rel="noopener noreferrer">Facebook-এ INARA-কে ফলো বা যোগাযোগ করুন</a>
+          <div class="result-advice"><strong>নির্ভুল মাপের জন্য</strong><p>দিনের শেষে ২–৩ বার মাপ নিন। আঙুল খুব ঠান্ডা বা ফোলা থাকলে মাপ নেবেন না। আংটি যেন গিঁট পার হয় এবং আরামদায়ক থাকে।</p></div>
+          <p class="disclaimer">ফলাফলটি আপনার মাপের ভিত্তিতে সবচেয়ে কাছের প্রচলিত US Size। কাগজের অবস্থান, আঙুলের fit, আংটির shape এবং মাপ নেওয়ার কৌশল ফলাফলে প্রভাব ফেলতে পারে; এটি নিশ্চিত guarantee নয়।</p>
+        </div>
+      </section>
+    </main>
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  </div>
+  <script type="module" src="app.js"></script>
+</body>
+</html>

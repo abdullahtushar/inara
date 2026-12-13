@@ -1,0 +1,17 @@
+Options -Indexes
+RewriteEngine On
+
+# Protect private SQLite databases, scripts, and tests
+RewriteRule ^(data|tests)/ - [F,L]
+RewriteRule \.(sqlite|mjs|bat)$ - [F,L]
+
+# Route all /api/* requests to php-api.php
+RewriteCond %{REQUEST_URI} ^/api/
+RewriteRule ^api/(.*)$ php-api.php [QSA,L]
+
+# Clean extensionless HTML routing
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteCond %{REQUEST_FILENAME}.html -f
+RewriteRule ^(.+)$ $1.html [L]
+

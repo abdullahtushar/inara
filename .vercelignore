@@ -1,0 +1,13 @@
+data/*.sqlite
+data/*.sqlite-wal
+data/*.sqlite-shm
+uploads/
+tests/
+server.mjs
+start.bat
+router.php
+php-api.php
+.htaccess
+ring-sizer/.htaccess
+README.md
+

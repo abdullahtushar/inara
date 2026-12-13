@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 320">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="45%" r="65%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#f6f0f0"/>
+    </radialGradient>
+    <linearGradient id="gold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f5df96"/>
+      <stop offset="45%" stop-color="#d4af37"/>
+      <stop offset="100%" stop-color="#9e7a19"/>
+    </linearGradient>
+    <linearGradient id="silver" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="50%" stop-color="#c9c9cf"/>
+      <stop offset="100%" stop-color="#87878f"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="320" fill="url(#bg)"/>
+  <circle cx="200" cy="155" r="108" fill="none" stroke="#eee4e4" stroke-width="1"/>
+  
+      <circle cx="200" cy="166" r="58" fill="none" stroke="url(#gold)" stroke-width="13"/>
+      <ellipse cx="200" cy="108" rx="22" ry="15" fill="url(#gold)" stroke="#b38b22" stroke-width="1.5"/>
+      <text x="200" y="113" text-anchor="middle" font-family="Georgia, serif" font-size="12" font-weight="700" fill="#4f3a06">IN</text>
+    
+  <text x="200" y="268" text-anchor="middle" font-family="Georgia, serif" font-size="13" letter-spacing="3" fill="#111111" font-weight="700">PERSONALIZED</text>
+  <text x="200" y="288" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" fill="#777777">Monogram & Date</text>
+</svg>

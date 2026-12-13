@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shop Rings — INARA Bangladesh</title>
+  <link rel="icon" type="image/png" href="/assets/favicon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;600;700&family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/css/store.css" />
+</head>
+<body>
+  <div id="siteHeaderRoot"></div>
+
+  <main class="section">
+    <div class="container">
+      <a href="/" class="page-home-bar">&larr; Back to Home</a>
+      <div class="section-header">
+        <div>
+          <p class="section-kicker">INARA Collection</p>
+          <h1 class="section-title">Shop Signature Rings</h1>
+          <p class="section-subtitle">Explore couple bands, custom name engravings, fingerprint keepsakes, and minimalist rings.</p>
+        </div>
+        <a href="/ring-size-guide.html" class="btn btn-dark btn-sm">Ring Size Guide</a>
+      </div>
+
+      <div style="display:grid;gap:14px;margin-bottom:26px;padding:18px;border-radius:14px;background:#f8f5f5;border:1px solid #eee;">
+        <div style="display:flex;flex-wrap:wrap;gap:12px;align-items:center;">
+          <input type="search" id="shopSearch" class="text-input" placeholder="Search ring name or material..." style="flex:1;min-width:220px;" />
+          <select id="shopSort" class="select-input" style="width:210px;">
+            <option value="featured">Sort: Featured</option>
+            <option value="best-selling">Best Selling</option>
+            <option value="newest">Newest</option>
+            <option value="price-asc">Price: Low to High</option>
+            <option value="price-desc">Price: High to Low</option>
+          </select>
+          <label style="display:inline-flex;align-items:center;gap:6px;font-size:13.5px;font-weight:600;cursor:pointer;">
+            <input type="checkbox" id="shopCustomOnly" /> Customizable Only
+          </label>
+        </div>
+        <div class="chip-row" id="shopCategoryPills"></div>
+      </div>
+
+      <div id="shopMeta" style="font-size:13px;color:#777;margin-bottom:14px;"></div>
+      <div class="product-grid" id="shopProductsGrid"></div>
+    </div>
+  </main>
+
+  <div id="siteFooterRoot"></div>
+  <script type="module" src="/js/shop.js"></script>
+</body>
+</html>
+

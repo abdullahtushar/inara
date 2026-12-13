@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>INARA — Custom Rings, Engravings &amp; Easy Ring Size Guide</title>
+  <link rel="icon" type="image/png" href="/assets/favicon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;600;700&family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/css/store.css" />
+</head>
+<body>
+  <div id="siteHeaderRoot"></div>
+
+  <main>
+    <section class="hero-section">
+      <div class="container">
+        <div class="hero-banner-shell">
+          <div class="hero-banner-frame">
+            <span class="hero-banner-badge" id="heroBannerBadge">Featured Collection</span>
+            <img id="heroBannerImg" src="/assets/inara-cover-banner.jpg" alt="INARA Custom Rings &amp; Gifts" width="960" height="320" fetchpriority="high" />
+          </div>
+          <div class="hero-caption-strip">
+            <span id="heroBannerCaption">Custom Engravings &middot; Fingerprint Keepsakes &middot; Promise Rings</span>
+            <strong id="heroSocialHandle">@inara.rings</strong>
+          </div>
+        </div>
+
+        <div class="hero-intro-bar">
+          <div class="hero-intro-copy">
+            <p class="section-kicker">INARA &middot; Bangladesh</p>
+            <h1 class="hero-headline" id="heroBannerHeadline">Every Ring Has a Story.</h1>
+            <p class="hero-copy" id="heroBannerSubtitle">
+              Make your moments unforgettable with personalized name engravings, real fingerprint keepsake bands, and easy online ring sizing.
+            </p>
+          </div>
+          <div class="hero-actions">
+            <a href="/shop.html" class="btn btn-primary">SHOP COLLECTION</a>
+            <a href="/shop.html?customizable=true" class="btn btn-outline">CUSTOMIZE YOUR RING</a>
+            <a href="/ring-size-guide.html" class="btn btn-dark">FIND YOUR RING SIZE</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="container">
+      <div class="trust-grid" id="trustGrid"></div>
+    </section>
+
+    <section class="section section-soft">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <p class="section-kicker">Curated Styles</p>
+            <h2 class="section-title">Shop by Category</h2>
+          </div>
+          <a href="/shop.html" class="btn btn-outline btn-sm">View All Rings</a>
+        </div>
+        <div class="category-grid" id="categoriesGrid"></div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <p class="section-kicker">Most Loved</p>
+            <h2 class="section-title">Best Sellers</h2>
+          </div>
+          <a href="/shop.html?sort=best-selling" class="btn btn-outline btn-sm">See All Best Sellers</a>
+        </div>
+        <div class="product-grid" id="bestSellersGrid"></div>
+      </div>
+    </section>
+
+    <section class="section section-soft" id="ring-size-finder">
+      <div class="container">
+        <div class="feature-card dark-feature">
+          <div>
+            <p class="section-kicker">Easy Online Sizing</p>
+            <h2 class="section-title" style="color:#ffffff;">Not Sure About Your Ring Size?</h2>
+            <p class="section-subtitle">
+              Find your exact US size in under a minute using any ATM/bank card on your screen, a strip of paper, or a ring you already wear.
+            </p>
+            <div style="display:flex;flex-wrap:wrap;gap:12px;margin-top:22px;">
+              <a href="/ring-size-guide.html" class="btn btn-primary">OPEN RING SIZE GUIDE</a>
+              <a href="/ring-sizer/index.html" class="btn btn-outline" style="background:transparent;color:#ffffff;border-color:rgba(255,255,255,0.32);">
+                MEASURE ON SCREEN NOW
+              </a>
+            </div>
+          </div>
+
+          <div style="padding:20px;border-radius:16px;background:rgba(255,255,255,0.06);border:1px solid rgba(255,255,255,0.14);">
+            <strong style="display:block;margin-bottom:8px;font-size:15px;">Quick Ring Size Check</strong>
+            <p style="margin:0 0 12px;font-size:12.5px;color:#cccccc;">Enter your paper strip length or ring inside width (English or বাংলা digits like ৫৪.৪):</p>
+            <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:10px;">
+              <select id="homeEngType" class="select-input">
+                <option value="circumference">Paper Strip (Around Finger)</option>
+                <option value="diameter">Ring Inside Width</option>
+              </select>
+              <select id="homeEngUnit" class="select-input">
+                <option value="mm">mm</option>
+                <option value="cm">cm</option>
+                <option value="inch">inch</option>
+              </select>
+            </div>
+            <input id="homeEngInput" class="text-input font-bn" value="54.4" placeholder="e.g. 54.4 or ৫৪.৪" style="margin-bottom:12px;" />
+            <div id="homeEngOut" style="padding:12px 14px;border-radius:10px;background:#080808;border:1px solid #2c2c2c;"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <p class="section-kicker">Fresh Drops</p>
+            <h2 class="section-title">New Arrivals</h2>
+          </div>
+          <a href="/shop.html?sort=newest" class="btn btn-outline btn-sm">View All</a>
+        </div>
+        <div class="product-grid" id="newArrivalsGrid"></div>
+      </div>
+    </section>
+
+    <section class="section section-soft">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <p class="section-kicker">Verified Experiences</p>
+            <h2 class="section-title">Customer Reviews</h2>
+          </div>
+          <a href="/account.html" class="btn btn-outline btn-sm">Submit Verified Review</a>
+        </div>
+        <div id="homeReviewsWrap"></div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container" style="text-align:center;">
+        <p class="section-kicker">INARA Letters</p>
+        <h2 class="section-title" style="margin-bottom:10px;">A Little Love in Your Inbox.</h2>
+        <p class="section-subtitle" style="margin:0 auto 22px;max-width:500px;">
+          Receive new ring drops, gifting guides and custom engraving announcements&mdash;only with your consent.
+        </p>
+        <form id="newsletterForm" style="display:flex;justify-content:center;gap:10px;max-width:440px;margin:0 auto;flex-wrap:wrap;">
+          <input type="email" id="newsletterEmail" class="text-input" required placeholder="you@example.com" style="flex:1;min-width:220px;" />
+          <button type="submit" class="btn btn-primary">Subscribe</button>
+        </form>
+      </div>
+    </section>
+
+    <section class="section section-soft" id="our-story">
+      <div class="container">
+        <div class="feature-card">
+          <div>
+            <p class="section-kicker">Our Story &middot; Bespoke Studio</p>
+            <h2 class="section-title">Your Story. Your Ring. Your Way.</h2>
+            <p class="section-subtitle">
+              Turn a cherished name, milestone date, genuine fingerprint impression or meaningful message into a band crafted uniquely for you.
+            </p>
+            <div class="feature-points">
+              <div class="feature-point">Custom Name Engraving</div>
+              <div class="feature-point">Special Date Inside Band</div>
+              <div class="feature-point">True Fingerprint Etching</div>
+              <div class="feature-point">Real Photo Upload Studio</div>
+            </div>
+            <a href="/shop.html?customizable=true" class="btn btn-primary">CREATE YOUR CUSTOM RING</a>
+          </div>
+          <div style="border-radius:16px;overflow:hidden;border:1px solid #eee;">
+            <img src="/images/catalog/fingerprint-rings.svg" alt="INARA Custom Engraved &amp; Fingerprint Rings" loading="lazy" />
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="siteFooterRoot"></div>
+
+  <script type="module" src="/js/home.js"></script>
+</body>
+</html>

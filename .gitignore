@@ -1,0 +1,8 @@
+data/*.sqlite
+data/*.sqlite-wal
+data/*.sqlite-shm
+uploads/
+.vercel/
+node_modules/
+.DS_Store
+Thumbs.db
